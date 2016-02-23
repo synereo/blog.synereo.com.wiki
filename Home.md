@@ -6,7 +6,7 @@ draft
 ### Blog submission workflow:
 1.  clone blog.synereo.com to a new project
 2.  in the new project, create branch#1
-3.  in branch #1, re-format the new post into Kramdown
+3.  in branch #1, re-format the new blog post into Kramdown
 4.  add YAML front matter
 5.  rename the file to _posts/(date)-Synereo-Update.markdown
 6.  create branch#2 from branch#1
